@@ -1,3 +1,7 @@
 {
-    "repo_name": "Enter your project name"
+    "repo_name": "Enter your project name",
+    "description": "Cookiecutter for a simple Airflow DAG that reads a local file",
+    "author_name": "Juan",
+    "ingest_format": ["csv", "json"],
+    "storage_backend": ["s3", "azure", "gcp", "local"]
 }

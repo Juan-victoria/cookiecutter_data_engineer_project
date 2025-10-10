@@ -1,0 +1,9 @@
+# Acceso a S3
+boto3==1.35.0
+botocore==1.35.0
+pandas==2.2.2
+python-dotenv==1.0.1
+azure-storage-blob==12.20.0
+azure-identity==1.17.1
+google-cloud-storage==2.18.2
+google-auth==2.35.0
